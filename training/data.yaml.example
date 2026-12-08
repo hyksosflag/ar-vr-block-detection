@@ -1,0 +1,20 @@
+# YOLO dataset description for the logic-block detector (11 classes).
+# Copy to data.yaml and point `path` to your local copy of the dataset.
+# Check that the order of `names` matches the class ids in your label files.
+path: ./yolo_dataset
+train: images/train
+val: images/val
+
+nc: 11
+names:
+  - axis_block
+  - move_block
+  - step_block
+  - move_x_0_steps
+  - move_x_1_step
+  - move_x_2_steps
+  - move_x_3_steps
+  - move_y_0_steps
+  - move_y_1_step
+  - move_y_2_steps
+  - move_y_3_steps
